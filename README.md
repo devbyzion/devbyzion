@@ -2,7 +2,7 @@
 
 ### BSc IT (Software Engineering) | Software Developer
 
-Software Engineering student with hands-on experience building and deploying web and mobile applications.
+Software Engineering graduate with hands-on experience building and deploying web and mobile applications.
 
 ## 🛠️ Technologies
 
