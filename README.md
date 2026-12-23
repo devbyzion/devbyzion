@@ -2,7 +2,7 @@
 
 ### BSc IT (Software Engineering) | Software Developer
 
-Software Engineering graduate with hands-on experience building and deploying web and mobile applications.
+Software Engineering graduate with hands-on experience building and deploying web and mobile applications — currently sharpening my Linux, automation and CI/CD skills.
 
 ## 🛠️ Technologies
 
@@ -12,7 +12,7 @@ Software Engineering graduate with hands-on experience building and deploying we
 
 **Databases:** MySQL, Firebase
 
-**Tools:** Git, GitHub, Android Studio, XAMPP
+**DevOps & Tools:** Git, GitHub, Linux, Bash, CI/CD, Android Studio, XAMPP
 
 ## 🚀 Featured Projects
 
@@ -25,6 +25,10 @@ Android mobile detailing application built with Kotlin and Jetpack Compose. My p
 ### [Employee System](https://github.com/devbyzion/Small-Python-Projects/tree/main/Employee_System)
 Python employee-management application demonstrating OOP, modular programming, exception handling and API integration.
 
+## 🌱 Currently Learning
+
+Building out CI/CD, pipelines and automation in [ops-toolkit](https://github.com/devbyzion/ops-toolkit) and [CI-practice](https://github.com/devbyzion/CI-practice).
+
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/zion-cummings/) · [Email](mailto:zion10cummings@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/zion-cummings) · [Email](mailto:zion10cummings@gmail.com)
